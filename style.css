@@ -1,0 +1,272 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.calculator{
+    width:430px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.top-bar h2{
+    color:white;
+    font-size:28px;
+}
+
+#themeBtn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#8b5cf6;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+#themeBtn:hover{
+    transform:rotate(180deg);
+    background:#a855f7;
+}
+
+#display{
+    width:100%;
+    height:75px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background:#18122B;
+    color:white;
+    font-size:32px;
+    text-align:right;
+    padding:20px;
+    margin-bottom:25px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.buttons button{
+    height:65px;
+    border:none;
+    border-radius:15px;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+    background:#393053;
+    color:white;
+}
+
+.buttons button:hover{
+    background:#635985;
+    transform:translateY(-3px);
+}
+
+.operator{
+    background:#8b5cf6 !important;
+}
+
+.operator:hover{
+    background:#a855f7 !important;
+}
+
+.equal{
+    background:#ec4899 !important;
+}
+
+.equal:hover{
+    background:#db2777 !important;
+}
+
+.zero{
+    grid-column:span 2;
+}
+
+.calculator h3{
+    color:white;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.scientific{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+.scientific button{
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#1f1b3a;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.scientific button:hover{
+    background:#8b5cf6;
+    transform:scale(1.05);
+}
+
+.history{
+    width:300px;
+    min-height:720px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border-radius:25px;
+    padding:20px;
+    color:white;
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.history-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.history-header button{
+    border:none;
+    background:#ec4899;
+    color:white;
+    padding:8px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.history-header button:hover{
+    background:#db2777;
+}
+
+#historyList{
+    list-style:none;
+    max-height:620px;
+    overflow-y:auto;
+}
+
+#historyList li{
+    background:#1f1b3a;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    word-break:break-word;
+}
+
+body.light{
+    background:#f5f5f5;
+}
+
+body.light .calculator,
+body.light .history{
+    background:white;
+    color:#222;
+}
+
+body.light #display{
+    background:#ececec;
+    color:#111;
+}
+body.light .top-bar h2,
+body.light .calculator h3,
+body.light .history{
+    color:#222;
+}
+
+body.light .buttons button{
+    background:#dddddd;
+    color:#222;
+}
+
+body.light .buttons button:hover{
+    background:#bbbbbb;
+}
+
+body.light .scientific button{
+    background:#dddddd;
+    color:#222;
+}
+
+body.light .scientific button:hover{
+    background:#8b5cf6;
+    color:white;
+}
+
+body.light #historyList li{
+    background:#eeeeee;
+    color:#222;
+}
+
+@media(max-width:1000px){
+
+.container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.history{
+    width:430px;
+    min-height:auto;
+}
+}
+
+@media(max-width:480px){
+.calculator,
+.history{
+    width:100%;
+}
+.buttons button{
+    height:58px;
+    font-size:20px;
+}
+.scientific button{
+    height:50px;
+    font-size:15px;
+}
+#display{
+    font-size:28px;
+}
+.top-bar h2{
+    font-size:22px;
+}
+}
